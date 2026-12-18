@@ -10,3 +10,4 @@ __pycache__/
 
 # private PDFs, used locally by the build only
 publications/_papers/
+_scripts/
