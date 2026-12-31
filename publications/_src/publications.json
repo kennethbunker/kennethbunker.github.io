@@ -49,6 +49,37 @@
   },
   {
     "type": "article",
+    "title": "Retroceso representativo: índices de democracia, fragmentación del sistema de partidos y vínculos entre votantes y partidos",
+    "authors": [
+      "Kenneth Bunker"
+    ],
+    "journal": "Estudios Internacionales",
+    "volume": "58",
+    "issue": "215",
+    "pages": "9-38",
+    "year": 2026,
+    "online_date": "2026-12-31",
+    "doi": "10.5354/0719-3769.2026.87340",
+    "publisher": "Universidad de Chile",
+    "issn": "0719-3769 (online)",
+    "language": "es",
+    "abstract": "Democracy scores such as those of V-Dem and the Economist Intelligence Unit are widely used to track democratisation and democratic backsliding. They reward free and fair elections, open competition between parties, freedom of association and expression, limits on the executive and the rule of law. Although they cover nearly every institutional condition of democracy, they capture little of its most basic link, that is, whether the supply of parties matches the demand for them and how well those parties are linked to voters. A democracy can therefore appear stable or stronger in its score while it gains parties and loses voters. We examine whether democracy scores respond to the fragmentation of party systems and to weaker links between voters and parties, using a dataset compiled of 754 lower-house elections held under democracy in 113 countries from 1990 to 2025. We find that the V-Dem Liberal Democracy Index rises slightly with the effective number of parties, mainly in new democracies, while the EIU Democracy Index does not. Neither index varies with an expert measure of party linkages. Turnout, an alternative measure of the same link, is likewise unrelated to the V-Dem index and only weakly related to the EIU index, which counts it among its indicators. When we test the interaction, we find that the effect of party system fragmentation on the V-Dem index is greater where party linkages are clientelistic (rather than programmatic). We call the combination of party system fragmentation and the erosion of voter-party linkages representation backsliding. We argue that, unlike democratic backsliding, it can occur while contestation and rights remain intact, which may explain why some political crises are hard to predict.",
+    "abstract_es": "Los índices de democracia, como los de V-Dem y la Economist Intelligence Unit, son ampliamente utilizados para evaluar la democratización y el retroceso democrático. Premian las elecciones libres y justas, la competencia abierta entre partidos, la libertad de asociación y de expresión, los límites al poder ejecutivo y el Estado de derecho. Aunque cubren casi todas las condiciones institucionales de la democracia, captan poco de su vínculo más básico, es decir, si la oferta de partidos corresponde a la demanda por ellos y qué tan vinculados están esos partidos con los votantes. Una democracia puede, por lo tanto, parecer estable o más sólida según su puntaje mientras se suman partidos y se restan votantes. Examinamos si los índices de democracia responden a la fragmentación de los sistemas de partidos y al debilitamiento de los vínculos entre votantes y partidos, con una base de datos compilada con 754 elecciones de cámara baja realizadas en democracia en 113 países entre 1990 y 2025. Encontramos que el Índice de Democracia Liberal de V-Dem aumenta levemente con el número efectivo de partidos, sobre todo en las democracias nuevas, mientras que el Índice de Democracia de la EIU no lo hace. Ninguno de los dos índices varía con una medida de vínculos partidarios codificada por expertos. La participación electoral, una medida alternativa del mismo vínculo, tampoco se relaciona con el índice de V-Dem y solo débilmente con el de la EIU, que la incluye entre sus indicadores. Al evaluar la interacción, encontramos que el efecto de la fragmentación del sistema de partidos sobre el índice de V-Dem es mayor donde los vínculos partidarios son clientelares (en lugar de programáticos). Llamamos retroceso representativo a la combinación de la fragmentación del sistema de partidos y la erosión de los vínculos entre votantes y partidos. Sostenemos que, a diferencia del retroceso democrático, puede ocurrir mientras la competencia y los derechos se mantienen intactos, lo que puede ayudar a explicar por qué algunas crisis políticas son difíciles de predecir.",
+    "title_en": "Representation Backsliding: Democracy Scores, Party System Fragmentation and Voter-Party Linkages",
+    "keywords": [
+      "democracy indices",
+      "democratic backsliding",
+      "representation backsliding",
+      "party systems",
+      "electoral turnout",
+      "political representation"
+    ],
+    "pdf": "https://revistaei.uchile.cl/index.php/REI/article/download/87340/83632",
+    "slug": "2026-representation-backsliding-democracy-scores-party-system",
+    "cover_url": "https://revistaei.uchile.cl/public/journals/51/cover_issue_6610_es_ES.png"
+  },
+  {
+    "type": "article",
     "title": "Electoral reform and party-system fragmentation: diminishing marginal effects and vote–seat conversion limits in Chile’s concurrent local elections",
     "authors": [
       "Kenneth Bunker"
